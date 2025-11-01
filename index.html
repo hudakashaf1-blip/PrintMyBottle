@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ur">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Cup & Bottle Printing - PrintMyBottle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>PrintMyBottle</h1>
+        <p>Custom Printing on Cups & Bottles</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#order">Order Now</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <h2>Welcome to PrintMyBottle</h2>
+        <p>Get your custom designs printed on premium quality cups and bottles!</p>
+        <p>Perfect for gifts, promotional items, and personal use.</p>
+        <a href="#order">Order Now</a>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <div>
+            <h3>Custom Printed Cups</h3>
+            <img src="images/cup1.jpg" alt="Custom Printed Cup" width="300" height="300">
+            <p>High-quality ceramic and glass cups with your custom design</p>
+            <p>Price: Starting from Rs.1000</p>
+        </div>
+
+        <div>
+            <h3>Custom Printed Bottles</h3>
+            <img src="images/bottle1.jpg" alt="Custom Printed Bottle" width="300" height="300">
+            <p>Stainless steel and plastic bottles with personalized printing</p>
+            <p>Price: Starting from Rs.2000</p>
+        </div>
+
+        <div>
+            <h3>Gift Sets</h3>
+            <img src="images/giftset1.jpg" alt="Gift Set" width="300" height="300">
+            <p>Beautiful cup and bottle sets - perfect for gifting</p>
+            <p>Price: Starting from Rs.2000</p>
+        </div>
+
+        <div>
+            <h3>Bulk Orders</h3>
+            <img src="images/bulk1.jpg" alt="Bulk Orders" width="300" height="300">
+            <p>Special discounts on bulk orders for businesses and events</p>
+            <p>Price: Contact for quote</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Our Designs Gallery</h2>
+        <p>Check out some of our recent work:</p>
+
+        <div>
+            <img src="images/design1.jpg" alt="Design 1" width="250" height="250">
+            <img src="images/design2.jpg" alt="Design 2" width="250" height="250">
+            <img src="images/design3.jpg" alt="Design 3" width="250" height="250">
+            <img src="images/design4.jpg" alt="Design 4" width="250" height="250">
+            <img src="images/design5.jpg" alt="Design 5" width="250" height="250">
+            <img src="images/design6.jpg" alt="Design 6" width="250" height="250">
+            <img src="images/design7.jpg" alt="Design 7" width="250" height="250">
+            <img src="images/design8.jpg" alt="Design 8" width="250" height="250">
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order">
+        <h2>Place Your Order</h2>
+        <p>Fill out the form below to order your custom printed cups or bottles:</p>
+
+        <form action="submit_order.php" method="POST" enctype="multipart/form-data">
+            <div>
+                <label for="name">Your Name:</label><br>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="address">Delivery Address:</label><br>
+                <textarea id="address" name="address" rows="3" required></textarea>
+            </div>
+
+            <div>
+                <label for="product">Select Product:</label><br>
+                <select id="product" name="product" required>
+                    <option value="">-- Choose Product --</option>
+                    <option value="cup">Custom Printed Cup</option>
+                    <option value="bottle">Custom Printed Bottle</option>
+                    <option value="giftset">Gift Set</option>
+                    <option value="bulk">Bulk Order</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="quantity">Quantity:</label><br>
+                <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+            </div>
+
+            <div>
+                <label for="design">Design Details:</label><br>
+                <textarea id="design" name="design" rows="4"
+                    placeholder="Describe your design or any text you want printed" required></textarea>
+            </div>
+
+            <div>
+                <label for="file">Upload Your Design (Optional):</label><br>
+                <input type="file" id="file" name="file" accept="image/*">
+            </div>
+
+            <div>
+                <label for="message">Additional Message:</label><br>
+                <textarea id="message" name="message" rows="3"
+                    placeholder="Any special requirements or instructions"></textarea>
+            </div>
+
+            <div>
+                <button type="submit">Submit Order</button>
+                <button type="reset">Clear Form</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Get in touch with us for any queries:</p>
+
+        <div>
+            <p><strong>Phone:</strong> +92 300 1234567</p>
+            <p><strong>Email:</strong> hkashaf422@gmail.com</p>
+            <p><strong>Address:</strong> Chakwal, Punjab, Pakistan</p>
+            <p><strong>Business Hours:</strong> Monday - Saturday, 9:00 AM - 7:00 PM</p>
+        </div>
+
+        <div>
+            <h3>Follow Us</h3>
+            <p>
+                <a href="https://facebook.com/printmybottle" target="_blank">Facebook</a> |
+                <a href="https://instagram.com/printmybottle" target="_blank">Instagram</a> |
+                <a href="https://wa.me/923001234567" target="_blank">WhatsApp</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PrintMyBottle. All Rights Reserved.</p>
+        <p>Custom Cup & Bottle Printing Services in Pakistan</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

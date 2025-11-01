@@ -1,0 +1,322 @@
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #8f627c;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(135deg, #9859a5 0%, #764ba2 100%);
+    color: rgb(255, 255, 255);
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+}
+
+/* Navigation Styles */
+nav {
+    margin-top: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.7rem 1.5rem;
+    margin: 0 0.3rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Section Styles */
+section {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #925c86;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    border-bottom: 3px solid #a731a7;
+    padding-bottom: 0.5rem;
+}
+
+section h3 {
+    color: #764ba2;
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+section p {
+    margin-bottom: 1rem;
+    color: #555;
+}
+
+/* Hero Section */
+#home {
+    background: linear-gradient(135deg, #a75eb6 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+#home h2 {
+    color: white;
+    border-bottom: 3px solid white;
+    font-size: 2.5rem;
+}
+
+#home p {
+    font-size: 1.2rem;
+    margin: 1rem 0;
+    color: white;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 1rem 2.5rem;
+    background-color: white;
+    color: #9c66a1;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+#home a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Products Section */
+#products>div {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+#products>div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(211, 153, 208, 0.3);
+    border-color: #b06fc0;
+}
+
+#products img {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin: 1rem 0;
+    max-width: 100%;
+    height: auto;
+}
+
+#products p {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+}
+
+/* Gallery Section */
+#gallery>div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+#gallery img {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(172, 96, 165, 0.4);
+}
+
+/* Order Form Section */
+#order form>div {
+    margin-bottom: 1.5rem;
+}
+
+#order label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #af70be;
+    font-weight: 600;
+}
+
+#order input[type="text"],
+#order input[type="tel"],
+#order input[type="email"],
+#order input[type="number"],
+#order select,
+#order textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+#order input:focus,
+#order select:focus,
+#order textarea:focus {
+    outline: none;
+    border-color: #a35ba5;
+    box-shadow: 0 0 10px rgba(150, 92, 145, 0.2);
+}
+
+#order input[type="file"] {
+    padding: 0.5rem;
+}
+
+#order button {
+    padding: 1rem 2rem;
+    margin-right: 1rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#order button[type="submit"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+#order button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(126, 70, 126, 0.4);
+}
+
+#order button[type="reset"] {
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+#order button[type="reset"]:hover {
+    background-color: #e0e0e0;
+}
+
+/* Contact Section */
+#contact>div {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+}
+
+#contact p {
+    margin: 0.8rem 0;
+    font-size: 1.1rem;
+}
+
+#contact strong {
+    color: #764ba2;
+    transition: color 0.3s ease;
+}
+
+#contact a {
+    color: #764ba2;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+#contact a:hover {
+    color: #764ba2;
+    transition: color 0.3s ease;
+    text-decoration: underline;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+    color: #ecf0f1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 0.5rem auto;
+        width: 80%;
+    }
+
+    section {
+        margin: 1.5rem;
+        padding: 1.5rem;
+    }
+
+    #home h2 {
+        font-size: 1.8rem;
+    }
+
+    #gallery img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    #order button {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+}
